@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>habbolab: Habbo, opened up</title>
-<meta name="description" content="Open source projects for Habbo, stacked around openclient: the client, its extensions, openGlaze, the launcher and what runs underneath.">
+<meta name="description" content="Open source projects for Habbo, stacked around openclient: the client, its extensions, openGlaze, the launcher, Wired Studio, the MCP and what runs underneath.">
 <meta name="theme-color" content="#0e151c">
 <meta property="og:title" content="habbolab">
 <meta property="og:description" content="Open source projects for Habbo, stacked around openclient.">
@@ -49,6 +49,8 @@
 <li><a class="block" href="#extensions"><svg aria-hidden="true"><use href="#cube"/></svg><span>extensions</span></a></li>
 <li><a class="block" href="#openglaze"><svg aria-hidden="true"><use href="#cube"/></svg><span>openGlaze</span></a></li>
 <li><a class="block" href="#launcher"><svg aria-hidden="true"><use href="#cube"/></svg><span>launcher</span></a></li>
+<li><a class="block" href="#wiredstudio"><svg aria-hidden="true"><use href="#cube"/></svg><span>Wired Studio</span></a></li>
+<li><a class="block" href="#mcp"><svg aria-hidden="true"><use href="#cube"/></svg><span>MCP</span></a></li>
 </ul>
 <ul class="tier core">
 <li><a class="block" href="#openclient"><svg aria-hidden="true"><use href="#cube"/></svg><span>openclient</span></a></li>
@@ -57,6 +59,7 @@
 <li><a class="block" href="#gamedata"><svg aria-hidden="true"><use href="#cube"/></svg><span>gamedata</span></a></li>
 <li><a class="block" href="#unbobba"><svg aria-hidden="true"><use href="#cube"/></svg><span>unbobba</span></a></li>
 <li><a class="block" href="#relay"><svg aria-hidden="true"><use href="#cube"/></svg><span>relay</span></a></li>
+<li><a class="block" href="#wiredbase"><svg aria-hidden="true"><use href="#cube"/></svg><span>wiredbase</span></a></li>
 </ul>
 <p class="tier-name">Underneath</p>
 </nav>
@@ -101,6 +104,30 @@
 </div>
 <img class="shot" src="img/launcher.webp" width="1400" height="875" alt="The launcher with an avatar on an orange floor and a row of other avatars" loading="lazy">
 </section>
+
+<section class="project side wrap" id="wiredstudio">
+<img class="shot" src="img/wiredstudio.webp" width="1400" height="836" alt="Wired Studio showing a room in isometric view with its wired stacks" loading="lazy">
+<div class="project-text">
+<h2>Wired Studio</h2>
+<p>Every trigger, signal, variable and room link of a project, visual.</p>
+<ul class="links">
+<li><a class="button" href="https://habbolab.github.io/wiredstudio/">Open Wired Studio</a></li>
+<li><a class="button" href="https://github.com/habbolab/wiredstudio">GitHub</a></li>
+</ul>
+</div>
+</section>
+
+<section class="project side flip wrap" id="mcp">
+<div class="project-text">
+<h2>openclient MCP</h2>
+<p>Your assistant reads your room, inventory, wired and gamedata. It changes nothing.</p>
+<ul class="links">
+<li><a class="button" href="https://habbolab.github.io/mcp/">About the MCP</a></li>
+<li><a class="button" href="https://github.com/habbolab/mcp">GitHub</a></li>
+</ul>
+</div>
+<img class="shot small" src="img/mcp.webp" width="560" height="480" alt="The Link window in openclient, connected and listing what was read" loading="lazy">
+</section>
 </div>
 
 <section class="store" id="extensions" data-base="https://habbolab.github.io/extensions/">
@@ -143,6 +170,11 @@
 <h3>relay</h3>
 <p>A small WebSocket relay that connects openclient to the hotels.</p>
 <span class="links"><a class="button" href="https://github.com/habbolab/relay">GitHub</a></span>
+</li>
+<li id="wiredbase">
+<h3>wiredbase</h3>
+<p>Every wired box written down, and a reader for room exports.</p>
+<span class="links"><a class="button" href="https://habbolab.github.io/wiredbase/">Open wiredbase</a><a class="button" href="https://github.com/habbolab/wiredbase">GitHub</a></span>
 </li>
 </ul>
 </section>
