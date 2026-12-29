@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>habbolab: Habbo, opened up</title>
+<meta name="description" content="Open source projects for Habbo, stacked around openclient: the client, its extensions, openGlaze, the launcher and what runs underneath.">
+<meta name="theme-color" content="#0e151c">
+<meta property="og:title" content="habbolab">
+<meta property="og:description" content="Open source projects for Habbo, stacked around openclient.">
+<meta property="og:image" content="https://habbolab.github.io/img/card.png">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/pixelify-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" focusable="false">
+<symbol id="cube" viewBox="-2 -2 52 56">
+<path class="t" d="M24 0 48 12 24 24 0 12Z"/>
+<path class="l" d="M0 12 24 24v28L0 40Z"/>
+<path class="r" d="M48 12 24 24v28l24-12Z"/>
+</symbol>
+</svg>
+
+<header class="bar wrap">
+<a class="mark" href="./" aria-label="habbolab, home"><img src="img/logo.svg" alt="" width="40" height="40">habbolab</a>
+<nav aria-label="Main">
+<a href="#projects">Projects</a>
+<a href="#extensions">Extensions</a>
+<a href="https://github.com/habbolab">GitHub</a>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-text">
+<h1>Habbo, opened up.</h1>
+<p>Open source blocks for Habbo, stacked around openclient.</p>
+<div class="actions">
+<a class="button primary" href="https://habbolab.github.io/openclient/">Play openclient</a>
+<a class="button" href="#extensions">Browse extensions</a>
+</div>
+</div>
+<nav class="stack" aria-label="Diagram of how the projects stack">
+<p class="tier-name">Built on it</p>
+<ul class="tier above">
+<li><a class="block" href="#extensions"><svg aria-hidden="true"><use href="#cube"/></svg><span>extensions</span></a></li>
+<li><a class="block" href="#openglaze"><svg aria-hidden="true"><use href="#cube"/></svg><span>openGlaze</span></a></li>
+<li><a class="block" href="#launcher"><svg aria-hidden="true"><use href="#cube"/></svg><span>launcher</span></a></li>
+</ul>
+<ul class="tier core">
+<li><a class="block" href="#openclient"><svg aria-hidden="true"><use href="#cube"/></svg><span>openclient</span></a></li>
+</ul>
+<ul class="tier below">
+<li><a class="block" href="#gamedata"><svg aria-hidden="true"><use href="#cube"/></svg><span>gamedata</span></a></li>
+<li><a class="block" href="#unbobba"><svg aria-hidden="true"><use href="#cube"/></svg><span>unbobba</span></a></li>
+<li><a class="block" href="#relay"><svg aria-hidden="true"><use href="#cube"/></svg><span>relay</span></a></li>
+</ul>
+<p class="tier-name">Underneath</p>
+</nav>
+</div>
+</section>
+
+<div id="projects">
+<section class="project lead wrap" id="openclient">
+<div class="project-text">
+<h2>openclient</h2>
+<p>The official Habbo client as readable source, in your browser, with extensions.</p>
+<ul class="links">
+<li><a class="button primary" href="https://habbolab.github.io/openclient/">Play</a></li>
+<li><a class="button" href="https://github.com/habbolab/openclient/releases/latest">Download</a></li>
+<li><a class="button" href="https://github.com/habbolab/openclient">GitHub</a></li>
+</ul>
+</div>
+<img class="shot" src="img/openclient.webp" width="1600" height="786" alt="The extension store and the packet window of openclient" loading="lazy">
+</section>
+
+<section class="project side wrap" id="openglaze">
+<img class="shot" src="img/openglaze.webp" width="1400" height="823" alt="openGlaze with the navigator window open and a button selected" loading="lazy">
+<div class="project-text">
+<h2>openGlaze</h2>
+<p>Design Habbo windows in Habbo’s own layout XML, drawn by a real openclient.</p>
+<ul class="links">
+<li><a class="button" href="https://habbolab.github.io/openglaze/">Open openGlaze</a></li>
+<li><a class="button" href="https://github.com/habbolab/openglaze">GitHub</a></li>
+</ul>
+</div>
+</section>
+
+<section class="project side flip wrap" id="launcher">
+<div class="project-text">
+<h2>launcher</h2>
+<p>All your Habbos in one window. Pick an avatar and press Play.</p>
+<ul class="links">
+<li><a class="button" href="https://github.com/habbolab/launcher/releases/latest">Download</a></li>
+<li><a class="button" href="https://github.com/habbolab/launcher">GitHub</a></li>
+</ul>
+<p class="note">For Windows, macOS and Linux.</p>
+</div>
+<img class="shot" src="img/launcher.webp" width="1400" height="875" alt="The launcher with an avatar on an orange floor and a row of other avatars" loading="lazy">
+</section>
+</div>
+
+<section class="store" id="extensions" data-base="https://habbolab.github.io/extensions/">
+<div class="wrap">
+<div class="store-head">
+<div>
+<h2>Extensions</h2>
+<p>New windows, commands and tools, installed from the store inside openclient.</p>
+</div>
+<ul class="links">
+<li><a class="button" href="https://github.com/habbolab/extensions">GitHub</a></li>
+<li><a class="button" href="https://habbolab.github.io/extensions/index.json">Store index</a></li>
+</ul>
+</div>
+<form class="search" role="search" hidden>
+<label for="q">Search the store</label>
+<input id="q" name="q" type="search" autocomplete="off" spellcheck="false">
+<p class="count" role="status"></p>
+</form>
+<p class="store-state" role="status">The gallery needs JavaScript. <a href="https://github.com/habbolab/extensions#in-the-store">Read the list on GitHub</a>.</p>
+<ul class="gallery"></ul>
+<button class="button primary more" type="button" hidden></button>
+</div>
+</section>
+
+<section class="under wrap" aria-labelledby="under-title">
+<h2 id="under-title">Underneath</h2>
+<ul>
+<li id="gamedata">
+<h3>gamedata</h3>
+<p>A copy of each hotel’s gamedata that any page may read.</p>
+<span class="links"><a class="button" href="https://habbolab.github.io/gamedata/">Data</a><a class="button" href="https://github.com/habbolab/gamedata">GitHub</a></span>
+</li>
+<li id="unbobba">
+<h3>unbobba</h3>
+<p>Turns Habbo’s scrambled client back into readable source.</p>
+<span class="links"><a class="button" href="https://github.com/habbolab/unbobba">GitHub</a></span>
+</li>
+<li id="relay">
+<h3>relay</h3>
+<p>A small WebSocket relay that connects openclient to the hotels.</p>
+<span class="links"><a class="button" href="https://github.com/habbolab/relay">GitHub</a></span>
+</li>
+</ul>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap">
+<a class="mark" href="./" aria-label="habbolab, home"><img src="img/logo.svg" alt="" width="40" height="40">habbolab</a>
+<p>Not affiliated with Habbo or Sulake. Habbo’s art and data belong to Sulake.</p>
+<a href="https://github.com/habbolab">github.com/habbolab</a>
+</div>
+</footer>
+
+<dialog class="viewer" aria-labelledby="viewer-title">
+<div class="viewer-head">
+<h3 id="viewer-title"></h3>
+<form method="dialog"><button class="button">Close</button></form>
+</div>
+<div class="viewer-shots"></div>
+</dialog>
+</body>
+</html>
